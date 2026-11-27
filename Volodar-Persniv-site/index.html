@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0d0a07">
+    <meta name="description" content="Путівник світом «Володаря Перснів» Дж. Р. Р. Толкіна: сюжет трилогії, народи й істоти Середзем’я, магія та відмінності між книгою і фільмами.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; upgrade-insecure-requests">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Володар Перснів — путівник Середзем’ям">
+    <meta property="og:description" content="Досліджуйте історію Персня, народи Середзем’я, його істот і магію у путівнику за світом Дж. Р. Р. Толкіна.">
+    <title>Володар Перснів — путівник Середзем’ям</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти до вмісту</a>
+
+    <header class="site-header">
+      <a class="brand" href="#panel-home" aria-label="Хроніки Середзем’я — на головну">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="13.5"></circle>
+          <circle class="brand-mark-inner" cx="20" cy="20" r="9"></circle>
+        </svg>
+        <span class="brand-name">Хроніки Середзем’я</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Відкрити меню">
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Головна навігація">
+        <div class="tab-list" role="tablist" aria-label="Розділи путівника">
+          <button class="tab-button" id="tab-home" type="button" role="tab" aria-selected="true" aria-controls="panel-home" tabindex="0">Головна</button>
+          <button class="tab-button" id="tab-story" type="button" role="tab" aria-selected="false" aria-controls="panel-story" tabindex="-1">Сюжет</button>
+          <button class="tab-button" id="tab-book-film" type="button" role="tab" aria-selected="false" aria-controls="panel-book-film" tabindex="-1">Книга і фільм</button>
+          <button class="tab-button" id="tab-peoples" type="button" role="tab" aria-selected="false" aria-controls="panel-peoples" tabindex="-1">Раси</button>
+          <button class="tab-button" id="tab-creatures" type="button" role="tab" aria-selected="false" aria-controls="panel-creatures" tabindex="-1">Істоти</button>
+          <button class="tab-button" id="tab-magic" type="button" role="tab" aria-selected="false" aria-controls="panel-magic" tabindex="-1">Магія</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="tab-panel home-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Путівник світом Дж. Р. Р. Толкіна</p>
+            <h1>Володар <span>Перснів</span></h1>
+            <p class="hero-intro">На краю світу, де давні ліси шепочуть легенди, а гори бережуть пам’ять віків, доля всіх народів опиняється в руках маленького гоббіта.</p>
+            <p class="hero-detail">Вирушайте до Середзем’я — від затишного Ширу до тіней Мордору — і простежте шлях Персня, що може змінити долю світу.</p>
+            <button class="text-link" type="button" data-open-tab="tab-story">Розпочати подорож <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div class="ring-scene">
+            <div class="ring-glow" aria-hidden="true"></div>
+            <svg class="one-ring" viewBox="0 0 240 240" role="img" aria-labelledby="ring-title ring-description">
+               <title id="ring-title">Єдиний Перстень</title>
+              <desc id="ring-description">Золотий перстень обертається у сяйві, а його поверхню вкривають таємничі письмена.</desc>
+              <defs>
+                <linearGradient id="ring-gold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff1a3"></stop>
+                  <stop offset="0.34" stop-color="#c9a227"></stop>
+                  <stop offset="0.7" stop-color="#f0d878"></stop>
+                  <stop offset="1" stop-color="#8b6413"></stop>
+                </linearGradient>
+                <filter id="ring-light" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                  <feMerge>
+                    <feMergeNode in="blur"></feMergeNode>
+                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                  </feMerge>
+                </filter>
+              </defs>
+              <ellipse class="ring-band" cx="120" cy="120" rx="72" ry="91" transform="rotate(-28 120 120)" fill="none" stroke="url(#ring-gold)" stroke-width="17" filter="url(#ring-light)"></ellipse>
+              <ellipse class="ring-band-highlight" cx="120" cy="120" rx="72" ry="91" transform="rotate(-28 120 120)" fill="none" stroke="#fff1a3" stroke-width="2"></ellipse>
+              <path class="ring-inscription" d="M70 76c22-25 65-38 99-22M59 101c30-18 83-23 119-9M64 153c32 16 76 19 111 4" fill="none" stroke="#5d4110" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"></path>
+            </svg>
+            <p class="ring-caption">Один перстень, щоб правити усіма</p>
+          </div>
+        </div>
+
+        <div class="home-introduction content-width">
+          <p class="eyebrow">Легенда, що об’єднала народи</p>
+          <h2>Світ на межі темряви</h2>
+          <p>«Володар Перснів» — епічна оповідь про дружбу, мужність і спокусу владою. Коли давнє зло знову здіймається в Мордорі, гоббіт Фродо Торбин вирушає знищити Єдиний Перстень у полум’ї Ородруїну. Його шлях стає випробуванням не лише для нього самого, а й для всіх вільних народів.</p>
+          <div class="home-highlights">
+            <article class="highlight-card">
+              <p class="card-kicker">Давня історія</p>
+              <h3>Третя доба</h3>
+              <p>Події відбуваються наприкінці Третьої доби Середзем’я, коли стародавні сили готуються покинути цей світ.</p>
+            </article>
+            <article class="highlight-card">
+              <p class="card-kicker">Нелегкий вибір</p>
+              <h3>Сила милосердя</h3>
+              <p>Долю світу вирішують не лише мечі й корони, а й вірність, співчуття та здатність не піддатися спокусі.</p>
+            </article>
+            <article class="highlight-card">
+              <p class="card-kicker">Спільна дорога</p>
+              <h3>Дев’ять супутників</h3>
+              <p>Представники різних народів стають Братством, щоб підтримати хранителя Персня на його небезпечному шляху.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel content-width" id="panel-story" role="tabpanel" aria-labelledby="tab-story" tabindex="0" hidden>
+        <header class="section-heading">
+          <p class="eyebrow">Від затишного Ширу до Мордору</p>
+          <h2>Сюжет трилогії</h2>
+          <p>Три частини розповідають про одну вирішальну подорож: Перстень має бути знищений раніше, ніж Саурон поверне собі владу.</p>
+        </header>
+
+        <div class="story-overview">
+          <article class="story-book-card">
+            <p class="card-kicker">Перша частина</p>
+            <h3>Братство Персня</h3>
+            <p>Фродо успадковує перстень від Більбо й дізнається від Ґандальфа, що це втрачений Єдиний Перстень Саурона. Щоб урятувати Шир, він полишає домівку. У Рівендолі рада Елронда визначає мету походу, а дев’ятеро супутників стають Братством Персня. Подорож через Карадрас, копальні Морії та ліси Лотлоріен завершується розпадом Братства: Боромир гине, Мері й Піпіна захоплюють орки, а Фродо й Сем вирушають до Мордору самі.</p>
+          </article>
+          <article class="story-book-card">
+            <p class="card-kicker">Друга частина</p>
+            <h3>Дві вежі</h3>
+            <p>Араґорн, Леґолас і Ґімлі переслідують викрадачів гоббітів і опиняються у вирі війни за Роган. Мері й Піпін у лісі Фанґорн зустрічають ента Деревоборода, який веде свій народ проти Сарумана. Тим часом Фродо й Сем беруть у провідники Ґолума. Вони перетинають Ітілієн, проходять повз Мінас-Морґул і піднімаються таємною стежкою до перевалу Кіріт-Унґол.</p>
+          </article>
+          <article class="story-book-card">
+            <p class="card-kicker">Третя частина</p>
+            <h3>Повернення короля</h3>
+            <p>Саурон наступає на Ґондор, а Араґорн приймає своє призначення й кличе на допомогу сили, що сплять у Шляхах Мертвих. Після облоги Мінас-Тіріта війська вільних народів ідуть до Чорної Брами, щоб відвернути погляд Саурона від Фродо. На самому краю сили Персня перемагають хранителя, та Ґолум падає разом із ним у вогонь Ородруїну. Саурон зникає, а Араґорна коронують королем.</p>
+          </article>
+        </div>
+
+        <div class="timeline-section">
+          <h3>Ключові події</h3>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">01</span>
+              <div><h4>Більбо залишає Перстень Фродо</h4><p>На свій довгий день народження Більбо вирушає з Ширу, а перстень переходить до його небожа.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">02</span>
+              <div><h4>Фродо залишає Шир</h4><p>Фродо, Сем, Мері й Піпін тікають від Чорних вершників і прямують до Рівендолу.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">03</span>
+              <div><h4>Рада Елронда утворює Братство</h4><p>Представники вільних народів погоджуються нести Перстень до Ородруїну й знищити його.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">04</span>
+              <div><h4>Братство проходить крізь Морію</h4><p>У копальнях Ґандальф зустрічається з балроґом і падає в безодню, давши супутникам час урятуватися.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">05</span>
+              <div><h4>Братство розпадається</h4><p>Після загибелі Боромира Фродо й Сем продовжують шлях до Мордору, а Араґорн вирушає рятувати гоббітів.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">06</span>
+              <div><h4>Енти виступають проти Ізенґарда</h4><p>Деревобород і енти знищують укріплення Сарумана, відповідаючи на спустошення лісів.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">07</span>
+              <div><h4>Відбувається битва в Гельмовій Паді</h4><p>Роган вистоює перед військом Сарумана, поки Ґандальф шукає підмогу для оборонців.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">08</span>
+              <div><h4>Починається облога Мінас-Тіріта</h4><p>Військо Мордору штурмує столицю Ґондору, а Роган прибуває на допомогу в останню мить.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">09</span>
+              <div><h4>Вільні народи відволікають Саурона</h4><p>Араґорн веде військо до Чорної Брами, даючи Фродо й Семові можливість дістатися до Судної Гори.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">10</span>
+              <div><h4>Єдиний Перстень знищено</h4><p>Ґолум заволодіває Перснем і зникає у вогні Ородруїну. Вежа Саурона падає, а війна завершується.</p></div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">11</span>
+              <div><h4>Король повертається, хранителі — додому</h4><p>Араґорн стає королем, а гоббіти повертаються до Ширу, несучи в собі слід пережитого.</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="tab-panel content-width" id="panel-book-film" role="tabpanel" aria-labelledby="tab-book-film" tabindex="0" hidden>
+        <header class="section-heading">
+          <p class="eyebrow">Дві форми однієї легенди</p>
+          <h2>Книга і фільм</h2>
+          <p>Кінотрилогія Пітера Джексона зберігає основну мандрівку, але скорочує, переставляє або переосмислює чимало подій роману Толкіна.</p>
+        </header>
+
+        <div class="comparison-list">
+          <article class="comparison-card">
+            <h3>Том Бомбадил і старий ліс</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Фродо та його друзі зустрічають загадкового Тома Бомбадила, який рятує їх від Старого Верби й приймає у своєму домі. Перстень не має над ним влади, але Том не приєднується до походу.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Епізоди зі Старим Лісом, Томом і курганами не увійшли до кінотрилогії. Фільм швидше веде гоббітів від Ширу до Броду через ріку.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Ґлорфіндель і порятунок Фродо</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Ельфійський володар Ґлорфіндель знаходить пораненого Фродо й допомагає йому дістатися Броду Бруїнена. Коли вершники наздоганяють загін, Фродо сам протистоїть їм перед переправою.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Роль супутника на цьому відтинку шляху віддано Арвен. Саме вона везе Фродо до Рівендолу й закликає води ріки, щоб зупинити назґулів.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Похід і події в Брі</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Гоббіти довше мандрують Широм і зустрічають чимало мешканців, зокрема фермера Меґґота. У Брі вони спершу не довіряють Страйдерові, але згодом дізнаються, що це Араґорн.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Частину пригод на початку подорожі скорочено. У Брі Араґорн швидше постає як провідник і захисник, а напад назґулів на заїзд показано інакше, ніж у романі.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Фарамір і Перстень</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Фарамір дізнається про Перстень, але відмовляється привласнити його, кажучи, що не взяв би такої речі, навіть якби знайшов її на дорозі. Він дозволяє Фродо й Семові продовжити шлях.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>У кіно Фарамір спершу бере мандрівників у полон і веде їх до Осґіліата. Після зустрічі з назґулом він змінює рішення й відпускає їх.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Денетор, володар Ґондору</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Денетор — гордий і проникливий правитель, якого виснажує горе та спотворене бачення майбутнього. Він трагічно втрачає розум, але його образ має складніші політичні й родинні відтінки.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Кіно сильніше підкреслює його жорстокість до Фараміра та відчай під час облоги. Частину тонких мотивів і розмов із Ґандальфом скорочено.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Очищення Ширу</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Повернувшись додому, гоббіти виявляють, що Шир захопили й понівечили. Вони очолюють повстання, звільняють земляків і відновлюють свою домівку; згодом з’ясовується, що за лихом стояв Саруман.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Очищення Ширу не показано. Кіно завершує мандрівку коронацією Араґорна, від’їздом хранителів із Сірих Гаваней і поверненням Сема, Мері, Піпіна та Фродо до мирного Ширу.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="comparison-card">
+            <h3>Інші зміни оповіді</h3>
+            <div class="comparison-columns">
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">✦</span> Книга</h4>
+                <p>Роман має більше пісень, історичних відступів, мандрівних епізодів і внутрішніх роздумів. Наприклад, зустріч із Ґаладріель та спокуса Перснем розгортаються через довгі бесіди й випробування.</p>
+              </div>
+              <div class="comparison-side">
+                <h4><span aria-hidden="true">◈</span> Фільм</h4>
+                <p>Для кінематографічного темпу частину подій об’єднано, а деякі — перенесено між частинами. Арвен отримує розширену роль, тоді як лінії Ґолума, Боромира й боротьби за Ґондор зосереджують драматичну напругу.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel content-width" id="panel-peoples" role="tabpanel" aria-labelledby="tab-peoples" tabindex="0" hidden>
+        <header class="section-heading">
+          <p class="eyebrow">Народи, що творять історію</p>
+          <h2>Раси Середзем’я</h2>
+          <p>На долю світу впливають давні народи й незвичайні створіння. Кожен має власну історію, землю та випробування.</p>
+        </header>
+
+        <div class="people-grid">
+          <article class="people-card">
+            <img class="card-art" src="assets/elf.svg" alt="Ельфійський лучник у сутінковому лісі" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Першонароджені</p>
+            <h3>Ельфи</h3>
+            <p class="people-description">Безсмертні й проникливі мешканці Середзем’я, пов’язані з красою, пам’яттю та давньою мудрістю. Їхній час добігає кінця, і багато хто готується вирушити за море.</p>
+            <dl><dt>Батьківщина</dt><dd>Рівендол, Лотлоріен, Лісове Королівство</dd><dt>Особливості</dt><dd>Гострий зір, майстерність у ремеслах і луці, довге життя</dd><dt>Відомі представники</dt><dd>Елронд, Ґаладріель, Леґолас, Арвен</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/dwarf.svg" alt="Гном-коваль біля розпеченого горна" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Майстри каменю</p>
+            <h3>Гноми</h3>
+            <p class="people-description">Витривалий народ гірських залів, знаних гірничою справою, ковальством і любов’ю до коштовностей. Їхні клани бережуть давні звичаї та власні таємниці.</p>
+            <dl><dt>Батьківщина</dt><dd>Самотня Гора, Залізні Пагорби, колись — Морія</dd><dt>Особливості</dt><dd>Стійкість, майстерність у камені й металі, відданість родові</dd><dt>Відомі представники</dt><dd>Ґімлі, Торін Дубощит, Ґлоїн, Балін</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/human.svg" alt="Людський мандрівник перед мурами королівства" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Молодші діти Ілуватара</p>
+            <h3>Люди</h3>
+            <p class="people-description">Смертні народи Середзем’я живуть у багатьох королівствах і мають свободу обирати власний шлях. Їхня коротка доба може стати джерелом мужності або спокуси.</p>
+            <dl><dt>Батьківщина</dt><dd>Ґондор, Роган, Дейл та інші землі</dd><dt>Особливості</dt><dd>Різноманітні звичаї, сміливість, смертність і вільна воля</dd><dt>Відомі представники</dt><dd>Араґорн, Еовін, Фарамір, Денетор</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/hobbit.svg" alt="Гоббіт-мандрівник на стежці серед пагорбів" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Малий народ</p>
+            <h3>Гоббіти</h3>
+            <p class="people-description">Невисокі й миролюбні мешканці, які цінують садівництво, затишок і добру їжу. У важку годину вони виявляють відвагу, якої від них ніхто не чекав.</p>
+            <dl><dt>Батьківщина</dt><dd>Шир і прикордонні землі</dd><dt>Особливості</dt><dd>Невибагливість, тихий крок, стійкість до спокус і небезпек</dd><dt>Відомі представники</dt><dd>Фродо, Сем, Більбо, Мері, Піпін</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/orc.svg" alt="Орк-воїн у потертій броні" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Воїни Темного Володаря</p>
+            <h3>Орки</h3>
+            <p class="people-description">Жорстокі й войовничі створіння, яких сили темряви використовують у своїх арміях. Між різними загонами орків немає злагоди, і вони часто ворогують між собою.</p>
+            <dl><dt>Батьківщина</dt><dd>Мордор, Ізенґард та підземні твердині</dd><dt>Особливості</dt><dd>Ненависть до сонця, чисельність і сувора військова дисципліна</dd><dt>Відомі представники</dt><dd>Азоґ, Ґотмоґ та ватажки загонів Мордору</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/ent.svg" alt="Деревоподібний ент серед гілок пралісу" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Пастирі дерев</p>
+            <h3>Енти</h3>
+            <p class="people-description">Давні деревоподібні охоронці лісів, які мислять і говорять повільно, зате діють із великою силою. Вони пам’ятають світ, що був задовго до людських королівств.</p>
+            <dl><dt>Батьківщина</dt><dd>Ліс Фанґорн</dd><dt>Особливості</dt><dd>Надзвичайна сила, довголіття, зв’язок із деревами та лісами</dd><dt>Відомі представники</dt><dd>Деревобород та енти Фанґорну</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/nazgul.svg" alt="Назґул у темному плащі серед туману" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Примари Перснів</p>
+            <h3>Назґули</h3>
+            <p class="people-description">Дев’ять колишніх володарів-людей, поневолених Перснями Влади. Вони стали безтілесними слугами Саурона, а їхній ватажок знаний як Король-чаклун Анґмару.</p>
+            <dl><dt>Батьківщина</dt><dd>Колишні людські королівства</dd><dt>Особливості</dt><dd>Невидимість для звичайного ока, страхітливий голос і служіння Сауронові</dd><dt>Відомі представники</dt><dd>Король-чаклун і ще вісім назґулів</dd></dl>
+          </article>
+          <article class="people-card">
+            <img class="card-art" src="assets/maiar.svg" alt="Мудрий мандрівник зі світним посохом" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Давні сторожі лісу</p>
+            <h3>Майар</h3>
+            <p class="people-description">Духовні істоти, нижчі за могутністю від Валар, але наділені великою силою. У Середзем’ї вони можуть поставати в різних образах і втручатися в перебіг історії.</p>
+            <dl><dt>Батьківщина</dt><dd>Аман; у Середзем’ї — численні землі й оселі</dd><dt>Особливості</dt><dd>Духовна природа, давність і надзвичайні здібності</dd><dt>Відомі представники</dt><dd>Ґандальф, Саруман, Радагаст, Саурон</dd></dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel content-width" id="panel-creatures" role="tabpanel" aria-labelledby="tab-creatures" tabindex="0" hidden>
+        <header class="section-heading">
+          <p class="eyebrow">Небезпеки дикої землі</p>
+          <h2>Істоти Середзем’я</h2>
+          <p>Від прадавнього вогню під горами до тіней у глибоких печерах — ці істоти здатні змінити перебіг мандрівки.</p>
+        </header>
+
+        <div class="creature-grid">
+          <article class="creature-card">
+            <img class="card-art" src="assets/balrog.svg" alt="Балроґ здіймається серед кам’яних колон і полум’я" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Демон давнього світу</p>
+            <h3>Балроґ</h3>
+            <p>Могутній дух вогню й тіні, що ховався в глибинах Морії. Зустріч із ним на мосту Казад-дум коштує Братству його провідника.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="5">5 із 5</meter><strong>5 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/shelob.svg" alt="Шелоб чатувала в темній печері серед павутиння" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Володарка перевалу</p>
+            <h3>Шелоб</h3>
+            <p>Прадавня велетенська павучиха, нащадок Унґоліант. Вона плете сіті в темряві Кіріт-Унґолу й полює на кожного, хто наважиться пройти її лігвом.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="5">5 із 5</meter><strong>5 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/troll.svg" alt="Масивний троль із палицею поміж скель" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Сила підземель</p>
+            <h3>Тролі</h3>
+            <p>Великі й могутні істоти, яких темні володарі використовують як воїнів. Денне світло може обернути деяких із них на камінь.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="4">4 із 5</meter><strong>4 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/warg.svg" alt="Варґ насторожено дивиться з кам’янистого узвишшя" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Хижаки рівнин</p>
+            <h3>Варґи</h3>
+            <p>Великі злі вовки, що полюють зграями й нерідко супроводжують орків. Їхня швидкість робить відкриті землі небезпечними для мандрівників.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="3">3 із 5</meter><strong>3 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/eagle.svg" alt="Великий орел ширяє над гірськими вершинами" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Крилаті помічники</p>
+            <h3>Орли</h3>
+            <p>Величні птахи, що живуть у горах і часом приходять на допомогу вільним народам. Їхні володарі — незалежні істоти, а не звичайні вершники.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="2">2 із 5</meter><strong>2 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/mumakil.svg" alt="Мумакил крокує крізь пилову імлу" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Велетні півдня</p>
+            <h3>Мумакили</h3>
+            <p>Гігантські слоноподібні тварини з Гараду, яких виводять на поле бою разом із військом Півдня. Їхня сила й розмір можуть розладнати лави кінноти.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="4">4 із 5</meter><strong>4 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/dragon.svg" alt="Дракон стереже скарби в темній гірській печері" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Вогонь і скарби</p>
+            <h3>Дракони</h3>
+            <p>Давні крилаті або безкрилі потвори, відомі хитрістю, полум’ям і потягом до скарбів. Смауґ — один із найвідоміших драконів пізньої історії Середзем’я.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="5">5 із 5</meter><strong>5 із 5</strong></div>
+          </article>
+          <article class="creature-card">
+            <img class="card-art" src="assets/spiders.svg" alt="Велетенські павуки плетуть павутиння у темному лісі" width="640" height="400" loading="lazy" decoding="async">
+            <p class="card-kicker">Темрява під землею</p>
+            <h3>Павуки-нащадки Унґоліант</h3>
+            <p>Чудовиська, що оселилися в темних лісах і печерах. Їхній давній рід пов’язаний із Унґоліант — істотою, яка колись пожерла світло Дерев Валінора.</p>
+            <div class="danger-rating"><span>Рівень небезпеки</span><meter min="1" max="5" value="4">4 із 5</meter><strong>4 із 5</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel content-width" id="panel-magic" role="tabpanel" aria-labelledby="tab-magic" tabindex="0" hidden>
+        <header class="section-heading">
+          <p class="eyebrow">Сили, давніші за королівства</p>
+          <h2>Магія та Персні Влади</h2>
+          <p>Магія в оповіді Толкіна не є набором однакових заклять: це знання, воля, ремесло й природа істот, що вплітаються в історію світу.</p>
+        </header>
+
+        <div class="magic-section">
+          <h3>Майар у Середзем’ї</h3>
+          <p>Майар — духовні істоти, які служать Валар. Істарі, або Чарівники, прибули до Середзем’я в подобі старців, щоб підтримати його народи, а не правити ними.</p>
+          <div class="magic-grid">
+            <article class="magic-card">
+              <h4>Ґандальф Сірий</h4>
+              <p>Мандрівник і радник, який надихає інших на спротив. Він володіє вогнем, світлом і Нарьєю — одним із трьох Ельфійських Перснів. Після битви з балроґом повертається як Ґандальф Білий.</p>
+            </article>
+            <article class="magic-card">
+              <h4>Саруман Білий</h4>
+              <p>Голова ордену Істарі, знаний ученістю та голосом, що вміє переконувати. Прагнучи здобути владу, він відвертається від своєї місії та стає союзником Саурона.</p>
+            </article>
+            <article class="magic-card">
+              <h4>Радагаст Бурий</h4>
+              <p>Чарівник, близький до звірів і рослин. Він мешкає серед лісів, дбає про живих створінь і допомагає Ґандальфові звісткою про небезпеку.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="magic-section">
+          <h3>Ельфійське мистецтво</h3>
+          <div class="magic-feature">
+            <p>Ельфійська магія постає як гармонія з природою, пам’яттю та майстерністю. Вона живе у витончених речах, цілющому знанні й захисті осель. Світло Ґаладріелі, подароване Фродо у фіалі, допомагає йому пройти крізь пітьму, але не скасовує його випробувань.</p>
+          </div>
+        </div>
+
+        <div class="magic-section">
+          <h3>Персні Влади</h3>
+          <p>Персні створювали для впливу на володарів і народи. Єдиний Перстень Саурон викував таємно в Ородруїні, щоб підкорити інші персні й тих, хто їх носив.</p>
+          <div class="ring-groups">
+            <article class="ring-group">
+              <h4>Три — ельфійським володарям</h4>
+              <ol class="ring-list">
+                <li><strong>Вілья</strong> — Перстень Повітря, синій сапфір</li>
+                <li><strong>Ненья</strong> — Перстень Води, міфрил і білий камінь</li>
+                <li><strong>Нарья</strong> — Перстень Вогню, червоний камінь</li>
+              </ol>
+              <p>Ці персні створили без прямого втручання Саурона. До кінця Третьої доби їх носили Елронд, Ґаладріель і Ґандальф.</p>
+            </article>
+            <article class="ring-group">
+              <h4>Сім — володарям гномів</h4>
+              <ol class="ring-list">
+                <li>Перший Перстень гномам</li>
+                <li>Другий Перстень гномам</li>
+                <li>Третій Перстень гномам</li>
+                <li>Четвертий Перстень гномам</li>
+                <li>П’ятий Перстень гномам</li>
+                <li>Шостий Перстень гномам</li>
+                <li>Сьомий Перстень гномам</li>
+              </ol>
+              <p>Їхні імена в оповіді не наведені. Персні розпалювали жадобу золота, але гномів не вдалося підкорити так, як людей.</p>
+            </article>
+            <article class="ring-group">
+              <h4>Дев’ять — смертним людям</h4>
+              <ol class="ring-list">
+                <li>Перший Перстень людям</li>
+                <li>Другий Перстень людям</li>
+                <li>Третій Перстень людям</li>
+                <li>Четвертий Перстень людям</li>
+                <li>П’ятий Перстень людям</li>
+                <li>Шостий Перстень людям</li>
+                <li>Сьомий Перстень людям</li>
+                <li>Восьмий Перстень людям</li>
+                <li>Дев’ятий Перстень людям</li>
+              </ol>
+              <p>Людські володарі прагнули влади й довголіття, але поступово втратили власну волю та стали назґулами.</p>
+            </article>
+            <article class="ring-group one-ring-group">
+              <h4>Один — Темному Володарю</h4>
+              <p class="one-ring-name">Єдиний Перстень</p>
+              <p>Саурон викував його у вогні Ородруїну, вклавши в нього значну частину власної сили. На внутрішньому боці з’являються слова Чорного наріччя: «Один Перстень, щоб правити усіма, Один Перстень, щоб знайти їх, Один Перстень, щоб зібрати усіх і в темряві зв’язати».</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="magic-section">
+          <h3>Артефакти й темна воля</h3>
+          <div class="magic-grid">
+            <article class="magic-card">
+              <h4>Палантири</h4>
+              <p>Камені бачення, створені в давні часи. Вони дають змогу споглядати віддалені місця й спілкуватися з іншими каменями, однак побачене може ввести в оману того, хто не розуміє волі сильнішого співрозмовника.</p>
+            </article>
+            <article class="magic-card">
+              <h4>Світло Ґаладріелі</h4>
+              <p>Фіал, подарований Фродо, зберігає світло зорі Еаренділя. Він світить у темряві та дає хранителеві надію перед лицем Шелоб.</p>
+            </article>
+            <article class="magic-card">
+              <h4>Саурон</h4>
+              <p>Майар, який став Темним Володарем, покладається на обман, страх і прагнення підкоряти. Єдиний Перстень посилює його владу, та знищення Персня руйнує основу його могутності в Середзем’ї.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Хроніки Середзем’я</p>
+      <p>Путівник легендарним світом Дж. Р. Р. Толкіна</p>
+    </footer>
+  </body>
+</html>

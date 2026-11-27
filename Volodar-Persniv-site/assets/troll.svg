@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Гірський троль</title>
+  <desc>Масивний троль із грубою палицею стоїть серед скель.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#302a22"/><stop offset="1" stop-color="#0b0a08"/></linearGradient>
+    <radialGradient id="torch"><stop stop-color="#c98235" stop-opacity=".42"/><stop offset="1" stop-color="#c98235" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stone" x2="1" y2="1"><stop stop-color="#81745b"/><stop offset="1" stop-color="#30291f"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="178" cy="121" rx="128" ry="91" fill="url(#torch)"/>
+  <path d="M0 161 55 78l31 83 45-113 39 113 58-93 29 93 32-66 31 79v39H0z" fill="#11100d"/>
+  <path d="M104 200q-4-43 15-68l-20-37 14-43 36-21 41 15 21 43-16 43q23 27 19 68z" fill="url(#stone)" stroke="#a28c59" stroke-width="3"/>
+  <path d="m110 86-29-20-11 25 35 17m110-24 30-21 12 25-35 18" fill="#635947" stroke="#a28c59" stroke-width="3"/>
+  <path d="m126 69 25-22 34 4 25 29-20-8-17 10-17-10-20 9z" fill="#433b2e"/>
+  <path d="m130 89 18 4m31-4 18-4" stroke="#e2bc69" stroke-width="4" stroke-linecap="round"/>
+  <path d="m147 105 15 7 14-8" fill="none" stroke="#372a1d" stroke-width="5"/>
+  <path d="m72 69 17-5 44 119-15 7z" fill="#6c4828" stroke="#b28b4f" stroke-width="3"/>
+  <path d="m65 58 31-11 13 31-31 11z" fill="#76664b" stroke="#d0b46b" stroke-width="3"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

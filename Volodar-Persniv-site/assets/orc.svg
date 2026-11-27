@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Орк-воїн</title>
+  <desc>Похмурий орк у потертій броні постає на тлі диму й жару.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#30231a"/><stop offset="1" stop-color="#0d0b09"/></linearGradient>
+    <radialGradient id="fire"><stop stop-color="#b85623" stop-opacity=".5"/><stop offset="1" stop-color="#b85623" stop-opacity="0"/></radialGradient>
+    <linearGradient id="iron"><stop stop-color="#82745a"/><stop offset="1" stop-color="#29251e"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="173" cy="116" rx="126" ry="90" fill="url(#fire)"/>
+  <path d="M0 171 35 139l31 30 34-48 45 50 42-46 36 40 47-38 50 46v27H0z" fill="#100d0a"/>
+  <path d="M100 200q5-45 22-64l-9-27 12-44 41-21 45 20 12 41-13 34q22 22 24 61z" fill="url(#iron)" stroke="#8e7041" stroke-width="2"/>
+  <path d="m111 82-20-19 10 39 22 5m99-26 20-19-10 39-22 5" fill="#706048" stroke="#b29250" stroke-width="2"/>
+  <path d="M124 76q9-29 42-29 34 0 43 30l-8 40q-14 27-35 30-23-6-36-31z" fill="#877150"/>
+  <path d="m131 76 22-20 32 4 19 22-20-8-15 7-17-6-18 9z" fill="#252019"/>
+  <path d="m139 91 20 6-19 6zm48 0-19 6 18 6z" fill="#de9e37"/>
+  <path d="m156 102 8 3 8-4-7 16z" fill="#32251c"/>
+  <path d="m147 124 10-10 7 13 8-14 10 12-17 16z" fill="#ded1b1"/>
+  <path d="M86 152h20m128-15 19 8" stroke="#bb4730" stroke-width="4"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

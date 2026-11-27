@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Мумакил південних земель</title>
+  <desc>Велетенська слоноподібна тварина з бивнями крокує крізь пилову імлу.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#3b2a1d"/><stop offset="1" stop-color="#100c08"/></linearGradient>
+    <radialGradient id="dust"><stop stop-color="#d39b49" stop-opacity=".38"/><stop offset="1" stop-color="#d39b49" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hide" x2="1" y2="1"><stop stop-color="#a18457"/><stop offset="1" stop-color="#493824"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="161" cy="127" rx="148" ry="83" fill="url(#dust)"/>
+  <path d="M0 170q72-28 145 0t175-2v32H0z" fill="#15100b"/>
+  <path d="M73 79q24-34 86-27 59 7 72 54l-18 32-30 10-8 52h-18l-5-49-53-1-14 50H66l7-60-21-28z" fill="url(#hide)" stroke="#c5a267" stroke-width="3"/>
+  <path d="M220 92q30 2 34 28l-8 35q-13 20-19 2l-2-26-18-16z" fill="#806544" stroke="#c5a267" stroke-width="3"/>
+  <path d="M230 121q22 10 29 31 2 15-8 20-8-1-8-15l-14-14" fill="none" stroke="#e3d3a4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M217 121q-22 9-27 29-1 15 9 18 8-1 8-14l13-12" fill="none" stroke="#e3d3a4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 68V48h92v32" fill="#39281a" stroke="#d0ad65" stroke-width="3"/>
+  <path d="M109 48q34-31 66 0" fill="#6f4d2b" stroke="#d0ad65" stroke-width="3"/>
+  <path d="M102 94q45 24 91 0" fill="none" stroke="#d8b66c" stroke-width="4"/>
+  <circle cx="222" cy="104" r="3" fill="#f0d878"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

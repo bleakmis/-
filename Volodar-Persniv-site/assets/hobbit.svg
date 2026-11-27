@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Гоббіт-мандрівник</title>
+  <desc>Невисокий мандрівник із торбою прямує звивистою стежкою через зелені пагорби.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#34402a"/><stop offset="1" stop-color="#17140c"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#e4bd5b" stop-opacity=".62"/><stop offset="1" stop-color="#e4bd5b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold"><stop stop-color="#f0d878"/><stop offset="1" stop-color="#8f742e"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><circle cx="235" cy="49" r="78" fill="url(#sun)"/>
+  <path d="M0 137q54-40 113 0t112-2q47-30 95 0v65H0z" fill="#202519"/>
+  <path d="M0 164q61-47 125 0t109-1q46-31 86-2v39H0z" fill="#11120d"/>
+  <path d="M227 200q-32-45-73-40-31 4-45 40" fill="none" stroke="#9d8050" stroke-width="8"/>
+  <path d="M117 200q4-39 20-56l-12-23 7-22 24-11 27 13 5 22-15 20q16 21 16 57z" fill="#695137" stroke="#b69a55" stroke-width="2"/>
+  <circle cx="156" cy="86" r="18" fill="#d5a778"/>
+  <path d="M138 85q0-24 19-25 19 2 18 25l-12-8-11 5-9-5z" fill="#60452c"/>
+  <path d="m136 119-19 39 19 7m39-45 26 35-17 9" fill="none" stroke="#866b43" stroke-width="6"/>
+  <path d="m192 128 20 6-6 32-24-5z" fill="#493821" stroke="#c09b50" stroke-width="2"/>
+  <path d="M130 182q11-6 22 0m17 0q12-6 23 0" stroke="#d9b66b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="82" cy="73" r="2" fill="#fff1a3"/><circle cx="270" cy="98" r="2" fill="#f0d878"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

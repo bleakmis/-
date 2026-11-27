@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Дракон у гірській печері</title>
+  <desc>Давній дракон стереже скарби в темній залі під горою.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#302018"/><stop offset="1" stop-color="#090807"/></linearGradient>
+    <radialGradient id="treasure"><stop stop-color="#e7b63f" stop-opacity=".56"/><stop offset="1" stop-color="#9e4b1d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="scale" x2="1" y2="1"><stop stop-color="#81633c"/><stop offset="1" stop-color="#272017"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="161" cy="157" rx="145" ry="58" fill="url(#treasure)"/>
+  <path d="M19 128 50 30l46 57 48-72 50 73 52-58 54 104" fill="#12100d" stroke="#62503a" stroke-width="4"/>
+  <path d="m88 136 43-72 51 44 42-29-16 53q-15 41-59 39-51-1-61-35z" fill="url(#scale)" stroke="#bd9651" stroke-width="3"/>
+  <path d="M162 103q24-49 73-35l32 24-27 23-35-4-26 24z" fill="#51402b" stroke="#b58b47" stroke-width="3"/>
+  <path d="m236 82 13-28 23 24-6 28" fill="#403324" stroke="#bb9655" stroke-width="3"/>
+  <path d="m244 94 14 2" stroke="#f0d878" stroke-width="4" stroke-linecap="round"/>
+  <path d="M106 103 67 55l13 72m105-7 50-47-23 82" fill="#35271c" stroke="#977448" stroke-width="3"/>
+  <path d="M112 157q-28 30-56 18l-8-9 34 1m104-8q39 26 62 5l14-12-37 8" fill="none" stroke="#80633d" stroke-width="7"/>
+  <circle cx="77" cy="168" r="4" fill="#f0d878"/><circle cx="101" cy="175" r="3" fill="#d89c34"/><circle cx="223" cy="168" r="4" fill="#f0d878"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

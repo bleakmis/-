@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Варґ на кам’янистому узвишші</title>
+  <desc>Великий сірий хижак насторожено дивиться з темного гірського хребта.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#353333"/><stop offset="1" stop-color="#0d0c0b"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#c2ae77" stop-opacity=".32"/><stop offset="1" stop-color="#c2ae77" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#968a75"/><stop offset="1" stop-color="#38332c"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><circle cx="228" cy="59" r="82" fill="url(#moon)"/>
+  <path d="M0 163 68 92l37 48 49-83 58 91 43-63 65 78v37H0z" fill="#11100e"/>
+  <path d="M53 143q17-28 57-24l33-28 46 7 37 28 43 11-21 20-40 4-22 31h-16l4-31-54-3-20 34h-17l8-38-37 7z" fill="url(#fur)" stroke="#ad9662" stroke-width="3"/>
+  <path d="m141 100 15-38 25 38-14 18z" fill="#716653" stroke="#b5a06f" stroke-width="3"/>
+  <path d="m174 101 24-25 13 33" fill="#6b604f" stroke="#b5a06f" stroke-width="3"/>
+  <path d="m179 116 16 2m20 3 13 4" stroke="#f0d878" stroke-width="4" stroke-linecap="round"/>
+  <path d="m226 140 19 5-15 7-15-6z" fill="#241b16"/>
+  <path d="M81 137q26-18 51-12m43 3q26 2 43 15" fill="none" stroke="#d3c7aa" stroke-opacity=".55" stroke-width="3"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

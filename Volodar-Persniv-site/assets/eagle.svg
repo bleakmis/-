@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Великий орел над горами</title>
+  <desc>Могутній золотавий орел ширяє над туманними гірськими вершинами.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#34342d"/><stop offset="1" stop-color="#11100d"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#e8c86c" stop-opacity=".52"/><stop offset="1" stop-color="#e8c86c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="feather" x2="0" y2="1"><stop stop-color="#d3b86c"/><stop offset="1" stop-color="#59472a"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><circle cx="165" cy="56" r="83" fill="url(#sun)"/>
+  <path d="M0 170 58 76l38 59 53-91 48 94 52-64 71 96v30H0z" fill="#151511"/>
+  <path d="m159 97-54-18-88-42 67 70-61-7 76 24-45 11 86-12 20 20 22-20 84 10-46-17 73-20-68 4 71-65-86 37-51 20z" fill="url(#feather)" stroke="#e0c878" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m157 97-14 36 17 24 18-25-12-34z" fill="#8c6d35"/>
+  <path d="m169 112 21 5-16 11z" fill="#e2b34a"/>
+  <path d="m149 103-45-15m50 26-63-9m90-1 42-16m-49 30 65-13" stroke="#493b26" stroke-width="3"/>
+  <path d="M80 175q74-18 157 0" fill="none" stroke="#d7c487" stroke-opacity=".28" stroke-width="3"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

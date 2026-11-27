@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Гном-коваль</title>
+  <desc>Гном із кованим молотом працює біля розпеченого гірського горна.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#392316"/><stop offset="1" stop-color="#100b08"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#e38630" stop-opacity=".6"/><stop offset="1" stop-color="#e38630" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe59a"/><stop offset="1" stop-color="#9d5525"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="232" cy="121" rx="83" ry="79" fill="url(#glow)"/>
+  <path d="M0 166h320v34H0z" fill="#0a0806"/><path d="M218 84h67v82h-67z" fill="#17100b" stroke="#8e592b" stroke-width="4"/>
+  <path d="M226 148q25-47 51 0v18h-51z" fill="#e18432" opacity=".8"/>
+  <path d="M102 200q2-51 22-75l-15-27 9-37 38-17 39 22 8 34-19 25q21 27 23 75z" fill="#443321" stroke="#ab8541" stroke-width="2"/>
+  <path d="m113 84 7-31 34-19 34 19 10 34-24-13-17 10-20-12z" fill="#736346"/>
+  <ellipse cx="156" cy="88" rx="27" ry="30" fill="#c99a64"/>
+  <path d="M130 94q5 37 26 49 23-12 28-48l-15 7-14-11-12 12z" fill="#e0d5bd"/>
+  <path d="m129 74 23-17 29 13-2 14-20-7-18 10z" fill="#18140f"/>
+  <path d="m98 75 14 7-21 60-14-7z" fill="#8b662f" stroke="#d2ad55" stroke-width="3"/>
+  <path d="m71 61 45 16-8 20-45-16z" fill="#54452e" stroke="#d9bd78" stroke-width="3"/>
+  <path d="m204 57 6-9m12 15 8-8m-42-19 3-10" stroke="#ffd77e" stroke-width="3" stroke-linecap="round"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

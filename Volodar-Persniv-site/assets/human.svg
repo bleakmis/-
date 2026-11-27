@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Людський мандрівник</title>
+  <desc>Мандрівник у плащі стоїть перед давніми мурами королівства.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#31302a"/><stop offset="1" stop-color="#100d09"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#c9a227" stop-opacity=".34"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold"><stop stop-color="#e9cc76"/><stop offset="1" stop-color="#80632e"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="160" cy="99" rx="130" ry="91" fill="url(#light)"/>
+  <path d="M0 145h35V86h31v59h20V63h34v82h30V95h34v50h22V70h30v75h30v55H0z" fill="#11100d" stroke="#77613b" stroke-width="2"/>
+  <path d="M107 200q8-53 28-77l-17-30 5-32 34-22 36 21 9 33-20 30q22 24 25 77z" fill="#24211a" stroke="#a98e53" stroke-width="2"/>
+  <path d="m122 89 2-31 34-24 35 23 7 31-18-13-27 7-18-9z" fill="#b29c72"/>
+  <path d="m137 83 19 9 21-8 3 16-21 12-20-13z" fill="#d4b980"/>
+  <path d="m115 103-34 87m115-87 35 87" stroke="#77613b" stroke-width="5"/>
+  <path d="m224 98 17-4 20 89-14 4z" fill="#8c8b80" stroke="#d9bd78" stroke-width="2"/>
+  <path d="m232 88 15 2 6 13-16 4z" fill="#b4a36c"/>
+  <path d="M32 150h24m42-15h18m125 12h27" stroke="#d7b85c" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

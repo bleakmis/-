@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Назґул — примара Персня</title>
+  <desc>Безтілесний вершник у темному плащі проступає крізь холодний туман.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#292824"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="#a99765" stop-opacity=".22"/><stop offset="1" stop-color="#a99765" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cloak" x2="0" y2="1"><stop stop-color="#504a3d"/><stop offset="1" stop-color="#11100e"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="162" cy="111" rx="141" ry="88" fill="url(#mist)"/>
+  <path d="M0 174q67-30 143 0t177 0v26H0z" fill="#10100e"/>
+  <path d="M110 200q4-48 25-72l-17-32 10-43 32-22 37 23 8 43-18 32q22 27 24 71z" fill="url(#cloak)" stroke="#766a51" stroke-width="2"/>
+  <path d="m120 58 39-34 42 32-8 30-18-16-17 9-19-10-16 15z" fill="#151513"/>
+  <path d="M141 79q17-15 35 0l-4 26q-12 20-27 2z" fill="#0a0b0b"/>
+  <path d="m145 89 10 2m13-2 10-2" stroke="#e5d18a" stroke-width="3" stroke-linecap="round"/>
+  <path d="m119 102-39 53m120-55 38 50" stroke="#302d25" stroke-width="10"/>
+  <path d="M77 146q-28 14-45 8m207-4q31 15 48 7" fill="none" stroke="#9a8b67" stroke-opacity=".32" stroke-width="5"/>
+  <path d="M39 59h38m164 10h39" stroke="#b8ad98" stroke-opacity=".2" stroke-width="2"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

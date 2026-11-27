@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Ельфійський лучник</title>
+  <desc>Стрункий лучник серед силуетів древніх дерев і місячного сяйва.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#302719"/><stop offset="1" stop-color="#100d09"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#c9a227" stop-opacity=".32"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff1a3"/><stop offset="1" stop-color="#9b711d"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/>
+  <ellipse cx="164" cy="88" rx="112" ry="93" fill="url(#light)"/>
+  <path d="M0 174 45 54l18 120 40-143 20 151M251 183l18-132 28 132" fill="#090806" opacity=".72"/>
+  <path d="M128 200q2-53 18-78l-20-22 4-30 32-19 31 20 4 29-22 22q19 25 21 78z" fill="#22251a" stroke="#9b843f" stroke-width="2"/>
+  <path d="m143 89-19-2 9-25 22-15 25 4 18 20-8 20-17-13-20 3z" fill="#b6a77b"/>
+  <path d="m145 104 13 12 17-14 9 7-8 19-16 12-18-16z" fill="#d0b77a"/>
+  <path d="M124 83q-16 51-4 91M229 81q17 51 5 91M120 92q12 19 5 40M228 91q-12 20-5 40" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="m151 140-14 60m51-59 18 59" stroke="#b9a56b" stroke-width="4"/>
+  <circle cx="165" cy="13" r="2" fill="#fff1a3"/><circle cx="79" cy="48" r="1.5" fill="#f0d878"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

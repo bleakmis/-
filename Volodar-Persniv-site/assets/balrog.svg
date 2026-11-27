@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Балроґ у підземній залі</title>
+  <desc>Велетенський демон вогню і тіні здіймається серед кам’яних колон.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#28180f"/><stop offset="1" stop-color="#090807"/></linearGradient>
+    <radialGradient id="fire"><stop stop-color="#f08a2d" stop-opacity=".78"/><stop offset="1" stop-color="#a33317" stop-opacity="0"/></radialGradient>
+    <linearGradient id="flame" x2="0" y2="1"><stop stop-color="#ffd66e"/><stop offset=".55" stop-color="#d34d1c"/><stop offset="1" stop-color="#30140d"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="162" cy="129" rx="124" ry="93" fill="url(#fire)"/>
+  <path d="M0 176 26 31l31 145m206 0 30-145 27 145" fill="#11100e" stroke="#514537" stroke-width="4"/>
+  <path d="m97 112-41-58 17-26 39 46 9 45m101-9 37-67 20 18-30 72" fill="url(#flame)" stroke="#9b3d1b" stroke-width="3"/>
+  <path d="M111 200q-8-52 14-86l-17-42 15-20 18 24 16-18 17 4 17 20 21-26 15 19-20 43q22 38 14 82z" fill="#17130e" stroke="#da6325" stroke-width="3"/>
+  <path d="m131 74-29-36-18 5 30 44m69-14 28-38 18 8-28 43" fill="none" stroke="#e7b24e" stroke-width="8" stroke-linecap="round"/>
+  <path d="m135 98 18 5m22-5 16-5" stroke="#ffda75" stroke-width="5" stroke-linecap="round"/>
+  <path d="M145 145q18-20 35 0l-4 55h-28z" fill="url(#flame)"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Шелоб у павутинні</title>
+  <desc>Прадавня велетенська павучиха чатувала в темній печері.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#26201a"/><stop offset="1" stop-color="#080807"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8f682c" stop-opacity=".3"/><stop offset="1" stop-color="#8f682c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#776046"/><stop offset="1" stop-color="#211913"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="159" cy="103" rx="139" ry="96" fill="url(#glow)"/>
+  <path d="M18 24 298 174M302 25 20 176M158 13v174M42 100h236M72 46l176 108M250 43 69 157" stroke="#9d8a67" stroke-opacity=".2" stroke-width="2"/>
+  <path d="m132 97-50-34-46 4 39 13-48 20 52-8 41 25m98-20 47-33 43 4-39 13 46 18-52-6-39 25M133 113l-48 26-39 32 55-18 51-32m66-8 47 26 38 29-53-16-49-30" fill="none" stroke="#88704b" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="160" cy="109" rx="25" ry="36" fill="url(#shell)" stroke="#b59658" stroke-width="2"/>
+  <ellipse cx="160" cy="72" rx="32" ry="25" fill="#35271c" stroke="#9b7543" stroke-width="3"/>
+  <circle cx="145" cy="71" r="4" fill="#df6635"/><circle cx="158" cy="65" r="4" fill="#df6635"/><circle cx="174" cy="71" r="4" fill="#df6635"/>
+  <path d="m146 87-13 12m40-13 13 12" stroke="#cfb67e" stroke-width="4" stroke-linecap="round"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>

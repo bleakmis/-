@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <title>Ент — пастир дерев</title>
+  <desc>Давній деревоподібний сторож здіймається поміж гілок пралісу.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#263427"/><stop offset="1" stop-color="#0d100b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#b29b4d" stop-opacity=".35"/><stop offset="1" stop-color="#b29b4d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bark" x2="1" y2="1"><stop stop-color="#80633a"/><stop offset="1" stop-color="#30291c"/></linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)"/><ellipse cx="157" cy="89" rx="119" ry="100" fill="url(#glow)"/>
+  <path d="M29 200 44 42l19 74 18-93 19 177m135 0 16-177 18 78 20-57 15 156" fill="#10150f"/>
+  <path d="M138 200q-10-46 5-76l-31-34 7-14 38 21-5-55 15-17 17 16-7 57 39-27 10 13-33 48q16 35 8 68z" fill="url(#bark)" stroke="#b89b58" stroke-width="3"/>
+  <path d="m142 122-29 19-15-2m88-18 30 18 15-4m-72-70-22-29-14-4m51 34 21-31 17-6" fill="none" stroke="#80633a" stroke-width="10" stroke-linecap="round"/>
+  <path d="m141 94 13 3m24-4 12-3" stroke="#f0d878" stroke-width="4" stroke-linecap="round"/>
+  <path d="m142 115 22 17 22-19" fill="none" stroke="#30291c" stroke-width="5"/>
+  <path d="M80 51q15-21 29 0m82-21q20-17 31 4M89 76l10-12m106 2 12 12" stroke="#75884d" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="92" cy="36" r="2" fill="#f0d878"/><circle cx="234" cy="52" r="2" fill="#f0d878"/>
+  <rect x="5" y="5" width="310" height="190" rx="13" fill="none" stroke="#c9a227" stroke-opacity=".42"/>
+</svg>
